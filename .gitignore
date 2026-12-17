@@ -1,0 +1,55 @@
+# Этот .gitignore подходит для проектов Unity (включая Unity 6)
+
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+
+# Кэш памяти и служебные папки редактора
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# Ассеты и метафайлы Asset Store (раскомментируйте, если не хотите пушить платные ассеты)
+# /[Aa]ssets/AssetStoreTools*
+
+# Автоматически генерируемые файлы проектов (Visual Studio / VS Code / Rider)
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Кэш Unity3D для Android/iOS и сборок
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+sysinfo.txt
+*.apk
+*.aab
+*.unitypackage
+*.app
+crashlytics-build.properties
+
+# Файлы кэша ОС
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Файлы временной блокировки и резервные копии
+*.orig
+*.rej
